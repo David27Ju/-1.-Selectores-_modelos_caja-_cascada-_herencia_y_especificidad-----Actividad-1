@@ -33,3 +33,37 @@ p2 {
     font-family: 'Times New Roman', Times, serif;
      font-style: italic;
 }
+
+/* Selector de ID (ID Selector) */
+#Id1 {
+    color: chartreuse;
+    font-size: 100px;
+    background-color: darkgreen;
+}
+
+#Id2 {
+    font-style: oblique;
+    font-weight: bold;
+    color: white;
+    background-color: black;
+}
+
+/* Selector universal (universe Selector) */
+* {
+    color: darkblue;
+    background-color: #f50b0b;
+
+}
+
+/* Selector de descendencia */
+ul li {
+    color: darkorange;
+    font-size: 30px;
+    background-color: white;
+}
+
+/* Selector de descendencia */
+thead td {
+    color: white;
+    background-color: black;
+}
